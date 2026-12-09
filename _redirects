@@ -1,0 +1,5 @@
+/www/* /:splat 301
+/donorman /apps/donorman/ 301
+/donorman/ /apps/donorman/ 301
+/hemoman /apps/hemoman/ 301
+/hemoman/ /apps/hemoman/ 301

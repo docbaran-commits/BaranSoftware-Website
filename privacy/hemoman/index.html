@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy notes — HemoMan | Baran Software</title>
+    <meta
+      name="description"
+      content="Pre-release privacy notes for HemoMan based on current source behavior."
+    />
+    <meta name="theme-color" content="#011752" />
+    <link rel="icon" href="../../assets/hemoman/HemoMan_1024.png" type="image/png" />
+    <link rel="stylesheet" href="../../css/styles.css" />
+    <link rel="canonical" href="https://baransoftware.app/privacy/hemoman/" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" data-site-header></header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="wrap">
+          <p class="breadcrumbs">
+            <a href="../../">Home</a> / <a href="../">Privacy</a> / HemoMan
+          </p>
+          <h1>HemoMan privacy notes</h1>
+          <p class="meta">
+            Pre-release summary derived from the HemoMan repository README and source. Not a final
+            App Store Connect privacy policy until product release packaging is complete.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap prose">
+          <div class="disclaimer" role="note">
+            These notes describe observed current behavior. Items that still need confirmation for
+            App Store submission are tracked in <code>PRELAUNCH.md</code>.
+          </div>
+
+          <h2>What HemoMan does today</h2>
+          <ul>
+            <li>
+              Computes cath-lab hemodynamic indices (including CI, SVI, SVR, PVR, PAPI, and RVSWI)
+              from clinician-entered bedside values in the application UI.
+            </li>
+            <li>
+              Optional OCR assist runs <strong>in the browser / on device</strong> using PP-OCRv4
+              (Paddle/ONNX) assets shipped with the app. The README states no cloud Vision keys are
+              required for this path.
+            </li>
+            <li>
+              OCR may use camera capture or gallery/file upload when the clinician chooses those
+              actions (<code>OcrAssist</code> supports camera, gallery, and file sources).
+            </li>
+            <li>
+              Local <code>fetch</code> is used to load same-origin OCR model / WASM assets with
+              cache controls — not to upload patient values to a Baran Software API in the documented
+              client path.
+            </li>
+          </ul>
+
+          <h2>What is not claimed here</h2>
+          <ul>
+            <li>No final App Privacy nutrition labels have been published for HemoMan yet.</li>
+            <li>No public App Store privacy questionnaire answers are available yet.</li>
+            <li>
+              No <code>PrivacyInfo.xcprivacy</code> file was found in the HemoMan tree during site
+              investigation.
+            </li>
+          </ul>
+
+          <h2>Medical disclaimer</h2>
+          <p>
+            Decision-support helper only. Verify against your lab’s standards and clinical judgment.
+          </p>
+
+          <h2>Contact</h2>
+          <p>
+            Use <a href="../../support/">Support</a> for company support destinations. Update this
+            page when a dedicated HemoMan privacy policy is finalized for App Store Connect.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" data-site-footer></footer>
+    <script src="../../js/site.js" defer></script>
+  </body>
+</html>

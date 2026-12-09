@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HemoMan — Cath-lab hemodynamics | Baran Software</title>
+    <meta
+      name="description"
+      content="HemoMan is an upcoming cath-lab hemodynamics calculator for CI, SVI, SVR, PVR, PAPI, and RVSWI, with optional on-device OCR of typewritten printouts."
+    />
+    <meta name="theme-color" content="#011752" />
+    <link rel="icon" href="../../assets/hemoman/HemoMan_1024.png" type="image/png" />
+    <link rel="stylesheet" href="../../css/styles.css" />
+    <link rel="canonical" href="https://baransoftware.app/apps/hemoman/" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" data-site-header></header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="wrap hero-grid">
+          <div>
+            <p class="breadcrumbs"><a href="../../">Home</a> / HemoMan</p>
+            <p class="eyebrow">Coming soon</p>
+            <h1>HemoMan</h1>
+            <p class="lede">
+              Cath-lab hemodynamics calculator — CI, SVI, SVR, PVR, PAPI, and RVSWI from bedside
+              inputs, with optional on-device OCR of typewritten printouts.
+            </p>
+            <div class="pill-row">
+              <span class="pill">PWA</span>
+              <span class="pill">On-device OCR</span>
+              <span class="pill">Decision support</span>
+            </div>
+            <div class="hero-actions">
+              <a class="btn btn-secondary" href="../../privacy/hemoman/">Privacy notes</a>
+              <a class="btn btn-primary" href="../../support/">Contact support</a>
+            </div>
+          </div>
+          <div style="display: grid; place-items: center">
+            <img
+              class="app-icon"
+              style="width: 10rem; height: 10rem; border-radius: 2.2rem"
+              src="../../assets/hemoman/HemoMan_1024.png"
+              alt="HemoMan application icon"
+              width="160"
+              height="160"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap prose reveal">
+          <h2>Planned capabilities</h2>
+          <p>
+            The following capabilities are documented in the HemoMan project README and source. This
+            page does not invent App Store listing copy or screenshots that are not yet packaged for
+            Connect.
+          </p>
+          <ul>
+            <li>Manual entry with <code>/</code> or <code>-</code> pressure parsing (MAP derived from sys/dia when omitted)</li>
+            <li>Live recalculation with clear “needs X” blockers</li>
+            <li>Soft range validation with inline messages</li>
+            <li>Confirm before clearing all fields</li>
+            <li>
+              OCR assist: on-device PP-OCRv4 (Paddle/ONNX) — capture or upload → auto-fill → results
+            </li>
+            <li>Installable PWA (<code>vite-plugin-pwa</code>)</li>
+          </ul>
+
+          <h2>OCR approach</h2>
+          <p>
+            HemoMan is designed to run OCR entirely in the browser (including offline use in an
+            iPhone PWA after the first model cache). No cloud Vision API keys are required for the
+            current client path. Same-origin OCR assets (models, ONNX Runtime WASM, OpenCV) ship
+            with the application.
+          </p>
+          <p>
+            Camera or photo library access may be requested when the clinician chooses capture or
+            gallery import for OCR assist.
+          </p>
+
+          <div class="disclaimer" role="note">
+            <strong>Disclaimer:</strong> Decision-support helper only. Verify against your lab’s
+            standards and clinical judgment.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" data-site-footer></footer>
+    <script src="../../js/site.js" defer></script>
+  </body>
+</html>
