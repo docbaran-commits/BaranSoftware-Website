@@ -3,14 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>DonorMan — Heart transplant size matching | Baran Software</title>
-    <meta
-      name="description"
-      content="DonorMan helps transplant clinicians size donor hearts to recipients using predicted heart mass (PHM), BMI, DuBois BSA, and undersize/oversize caution flags."
-    />
+    <title>DonorMan: heart transplant size matching | Baran Software</title>
+    <meta name="description" content="DonorMan sizes donor hearts to recipients using predicted heart mass (PHM). Say it or type it, for up to four donors and four recipients." />
     <meta name="theme-color" content="#011752" />
     <link rel="icon" href="../../assets/donorman/icon/icon-192.png" type="image/png" />
-    <link rel="stylesheet" href="../../css/styles.css" />
+    <link rel="stylesheet" href="../../css/styles.css?v=2" />
     <link rel="canonical" href="https://baransoftware.app/apps/donorman/" />
   </head>
   <body>
@@ -20,151 +17,63 @@
     <main id="main">
       <section class="page-hero">
         <div class="wrap">
-          <p class="breadcrumbs">
-            <a href="../../">Home</a> / DonorMan
-          </p>
+          <p class="breadcrumbs"><a href="../../">Home</a> / DonorMan</p>
           <div class="hero-grid">
             <div>
-              <p class="eyebrow">iOS · iPadOS · Web demo</p>
+              <p class="eyebrow">iPhone and iPad</p>
               <h1>DonorMan</h1>
-              <p class="lede">Heart transplant size match — predicted heart mass for donor and recipient sizing.</p>
-              <div class="pill-row">
-                <span class="pill">Medical</span>
-                <span class="pill">Bundle ID: com.docbaran.donorman</span>
-                <span class="pill">Free</span>
-              </div>
-              <div class="hero-actions">
-                <a
-                  class="btn btn-primary"
-                  href="https://docbaran-commits.github.io/donorman/"
-                  rel="noopener"
-                  >Open web demo</a
-                >
-                <a class="btn btn-secondary" href="../../privacy/donorman/">Privacy policy</a>
-              </div>
-              <p class="hero-note">
-                App Store listing is in preparation (Connect Apple ID 6829261100). A public App
-                Store URL is not available yet.
-              </p>
+              <p class="lede">Size a donor heart to a recipient with predicted heart mass (PHM). Say it or type it.</p>
+              <div class="pill-row"><span class="pill">Free 30-day trial</span><span class="pill">One-time purchase after that</span><span class="pill">No subscription</span><span class="pill">No account</span></div>
+              <div class="hero-actions"><a class="btn btn-primary" href="https://docbaran-commits.github.io/donorman/" rel="noopener">Open the web demo</a><a class="btn btn-secondary" href="../../privacy/donorman/">Privacy policy</a></div>
+              <p class="hero-note">Not in the App Store yet. The web demo is an earlier version, without voice.</p>
             </div>
-            <div class="phone-stage">
-              <div class="phone">
-                <img
-                  src="../../assets/donorman/marketing/01-phm-matching-framed.png"
-                  alt="DonorMan showing PHM matching with recipient and donor panels"
-                  width="390"
-                  height="844"
-                />
-              </div>
-            </div>
+            <div class="phone-stage"><div class="phone"><img src="../../assets/donorman/screens/answer.webp" alt="DonorMan showing a PHM ratio of 0.85, marked Undersized, for a made-up donor and recipient" width="402" height="874" /></div></div>
           </div>
         </div>
       </section>
 
       <section class="section">
         <div class="wrap">
-          <div class="section-head reveal">
-            <h2>What clinicians see</h2>
-            <p>From the App Store listing copy for DonorMan 1.0.</p>
-          </div>
-          <ul class="feature-list reveal" style="max-width: 40rem">
-            <li>Predicted heart mass (LV + RV) for recipient and donor</li>
-            <li>BMI and body surface area (DuBois) for each person</li>
-            <li>Donor ÷ recipient PHM ratio with a clear size band</li>
-            <li>Percent difference vs the recipient (UNOS online calculator convention)</li>
-            <li>Caution when PHM is undersized (&lt; 0.86) or oversized (&gt; 1.2)</li>
-          </ul>
-          <div class="pill-row reveal">
-            <span class="pill">Independent units: ft/in · cm · lb · kg</span>
-            <span class="pill">Landscape side-by-side panels</span>
-            <span class="pill">No login · No account</span>
-          </div>
+          <div class="section-head"><h2>What it does</h2><p>The answer first, in large type, with the numbers behind it.</p></div>
+          <ul class="feature-list">
+        <li><span>Tell it the sex, age, height and weight of the donor and recipient, in any order and in any units. It reads back what it heard and asks for what is missing</span></li>
+        <li><span>Or type on a large built-in keypad</span></li>
+        <li><span>Up to four donors and four recipients, by name if you like, with a table of every pair</span></li>
+        <li><span>Donor ÷ recipient PHM ratio, with a caution when it is undersized (&lt; 0.86) or oversized (&gt; 1.2)</span></li>
+        <li><span>Predicted heart mass (LV + RV), BMI and body surface area (DuBois) for each person</span></li>
+        <li><span>Send the results as a picture, with or without names</span></li>
+        <li><span>Light and dark mode. Voice needs iOS 26 or later</span></li>
+      </ul>
         </div>
       </section>
 
       <section class="section section-muted">
         <div class="wrap">
-          <div class="section-head reveal">
-            <h2>Screenshots</h2>
-            <p>Actual App Store Connect assets (iPhone Dynamic Island medium display).</p>
-          </div>
-          <div class="shot-strip reveal">
-            <figure class="shot">
-              <img
-                src="../../assets/donorman/screenshots/01-phm-matching.png"
-                alt="DonorMan defaults with mild undersize caution"
-                width="402"
-                height="874"
-              />
-              <figcaption>PHM matching — default scenario</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="../../assets/donorman/screenshots/02-size-ok.png"
-                alt="DonorMan showing size OK band"
-                width="402"
-                height="874"
-              />
-              <figcaption>Size OK band</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="../../assets/donorman/screenshots/03-caution.png"
-                alt="DonorMan showing undersize caution"
-                width="402"
-                height="874"
-              />
-              <figcaption>Undersize caution</figcaption>
-            </figure>
+          <div class="section-head"><h2>Screenshots</h2><p>Every name and number is made up.</p></div>
+          <div class="shot-strip">
+            <figure class="shot"><img src="../../assets/donorman/screens/answer.webp" alt="PHM ratio 0.85, Undersized, with a table of values" width="402" height="874" loading="lazy" /><figcaption>The answer, with a caution</figcaption></figure>
+            <figure class="shot"><img src="../../assets/donorman/screens/two-donors.webp" alt="Two donors compared for one recipient: 0.85 undersized and 1.14 acceptable" width="402" height="874" loading="lazy" /><figcaption>Two donors for one recipient</figcaption></figure>
+            <figure class="shot"><img src="../../assets/donorman/screens/dark.webp" alt="The same result in dark mode" width="402" height="874" loading="lazy" /><figcaption>Dark mode</figcaption></figure>
           </div>
         </div>
       </section>
 
       <section class="section">
-        <div class="wrap prose reveal">
-          <h2>Scientific basis</h2>
-          <p>
-            Formulas follow the adult MESA-based equations used by common UNOS / ISHLT PHM
-            calculators, as documented in the DonorMan application.
-          </p>
+        <div class="wrap prose">
+          <h2 style="margin-top: 0">Where the formulas come from</h2>
+          <p>The adult MESA-based equations used by common UNOS and ISHLT PHM calculators.</p>
           <div class="refs">
-            <cite>Bluemke DA et al. JAMA 2008; 299(22):2650–2659. MESA cohort (left ventricular mass).</cite>
-            <cite>Kawut SM et al. Circulation 2012; 125(23):2847–2856. MESA-RV cohort (right ventricular mass).</cite>
-            <cite>DuBois D &amp; DuBois EF. Archives of Internal Medicine 1916; 17(6):863–871 (BSA).</cite>
+            <cite>Left ventricle: Bluemke DA et al. J Am Coll Cardiol 2008; 52(25):2148–2155. <a href="https://doi.org/10.1016/j.jacc.2008.09.014" rel="noopener">doi.org/10.1016/j.jacc.2008.09.014</a></cite>
+            <cite>Right ventricle: Kawut SM et al. Circulation 2011; 123(22):2542–2551. <a href="https://doi.org/10.1161/CIRCULATIONAHA.110.985515" rel="noopener">doi.org/10.1161/CIRCULATIONAHA.110.985515</a></cite>
+            <cite>Size match cutoff: Kransdorf EP et al. J Heart Lung Transplant 2019; 38(2):156–165. <a href="https://doi.org/10.1016/j.healun.2018.09.017" rel="noopener">doi.org/10.1016/j.healun.2018.09.017</a></cite>
+            <cite>Body surface area: DuBois D, DuBois EF. Archives of Internal Medicine 1916; 17(6):863–871.</cite>
           </div>
-
-          <h2>What’s New (1.0)</h2>
-          <ul>
-            <li>Initial release of DonorMan for iPhone and iPad</li>
-            <li>Predicted heart mass matching for donor and recipient</li>
-            <li>BMI and DuBois BSA for each person</li>
-            <li>Undersize / oversize caution bands</li>
-            <li>Portrait equal panels and landscape side-by-side layout</li>
-          </ul>
-
-          <div class="disclaimer" role="note">
-            <strong>Important:</strong> DonorMan is a clinical calculation aid for adult sizing. It
-            is not a substitute for clinical judgment, institutional protocols, or official listing
-            tools. Not validated for pediatric recipients.
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-band">
-        <div class="wrap reveal">
-          <div class="section-head">
-            <h2>Privacy &amp; data practices</h2>
-            <p>
-              App Privacy nutrition label guidance for Connect: <strong>Data Not Collected</strong>.
-              Calculator inputs stay on-device for the session and are not persisted or uploaded.
-            </p>
-          </div>
-          <a class="btn btn-primary" href="../../privacy/donorman/">Read DonorMan privacy policy</a>
+          <div class="disclaimer" role="note" style="margin-top: 2rem"><strong>Important:</strong> DonorMan is a calculation aid for adult sizing. It is not a substitute for clinical judgment, institutional protocols or official listing tools. It is not validated for pediatric recipients.</div>
         </div>
       </section>
     </main>
 
     <footer class="site-footer" data-site-footer></footer>
-    <script src="../../js/site.js" defer></script>
+    <script src="../../js/site.js?v=2" defer></script>
   </body>
 </html>

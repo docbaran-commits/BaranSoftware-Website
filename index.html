@@ -3,15 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Baran Software — Intelligent tools for cardiovascular medicine</title>
-    <meta
-      name="description"
-      content="Baran Software builds clinical calculation applications for cardiovascular medicine, heart transplantation, and hemodynamics — including DonorMan and the upcoming HemoMan."
-    />
+    <title>Baran Software: iPhone tools for cardiovascular medicine</title>
+    <meta name="description" content="Baran Software makes iPhone apps for cardiovascular clinicians: DonorMan for transplant sizing, HemoMan for right heart cath numbers and ReferMan for patient referrals." />
     <meta name="theme-color" content="#011752" />
     <link rel="icon" href="./assets/donorman/icon/icon-192.png" type="image/png" />
-    <link rel="apple-touch-icon" href="./assets/donorman/icon/icon-192.png" />
-    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/styles.css?v=2" />
     <link rel="canonical" href="https://baransoftware.app/" />
   </head>
   <body>
@@ -24,107 +20,57 @@
           <div>
             <p class="eyebrow">Baran Software</p>
             <h1>Intelligent tools for cardiovascular medicine.</h1>
-            <p class="lede">
-              Designed for clinicians. Built around clinical workflows. Focused applications for
-              heart transplantation sizing and cath-lab hemodynamics.
-            </p>
+            <p class="lede">Three iPhone apps for clinicians: size a donor heart, work out a right heart cath, or dictate a referral. Say it or type it.</p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="./apps/donorman/">Explore DonorMan</a>
-              <a class="btn btn-secondary" href="./apps/hemoman/">Preview HemoMan</a>
+              <a class="btn btn-primary" href="./apps/donorman/">DonorMan</a>
+              <a class="btn btn-primary" href="./apps/hemoman/">HemoMan</a>
+              <a class="btn btn-primary" href="./apps/referman/">ReferMan</a>
             </div>
-            <p class="hero-note">
-              DonorMan is preparing for App Store release. A web demo is available while
-              submission completes.
-            </p>
+            <p class="hero-note">The apps are being tested and are not in the App Store yet. DonorMan has a <a href="https://docbaran-commits.github.io/donorman/" rel="noopener">web demo</a> of an earlier version.</p>
           </div>
-          <div class="phone-stage" aria-label="DonorMan on iPhone">
-            <div class="phone phone-secondary" aria-hidden="true">
-              <img
-                src="./assets/donorman/marketing/02-size-ok-framed.png"
-                alt=""
-                width="390"
-                height="844"
-              />
-            </div>
-            <div class="phone">
-              <img
-                src="./assets/donorman/marketing/01-phm-matching-framed.png"
-                alt="DonorMan iPhone screenshot showing predicted heart mass matching for recipient and donor"
-                width="390"
-                height="844"
-              />
-            </div>
+          <div class="phone-stage">
+            <div class="phone phone-secondary"><img src="./assets/hemoman/screens/results.webp" alt="HemoMan showing a cardiac index of 2.60 from made-up values" width="402" height="874" /></div>
+            <div class="phone"><img src="./assets/donorman/screens/two-donors.webp" alt="DonorMan comparing two made-up donors for one recipient" width="402" height="874" /></div>
           </div>
         </div>
       </section>
 
       <section class="section section-muted">
         <div class="wrap">
-          <div class="section-head reveal">
-            <h2>Clinical apps, introduced carefully</h2>
-            <p>
-              Each application is scoped to a real workflow — transparent formulas, on-device
-              calculation where possible, and clear medical disclaimers.
-            </p>
-          </div>
-
-          <div class="cards two">
-            <article class="card card-app reveal">
-              <img
-                class="app-icon"
-                src="./assets/donorman/icon/AppIcon-1024.png"
-                alt="DonorMan app icon"
-                width="88"
-                height="88"
-              />
-              <div>
-                <p class="badge badge-live">In preparation</p>
-                <h3>DonorMan</h3>
-                <p style="color: var(--muted); margin: 0.55rem 0 0">
-                  Predicted heart mass (PHM) matching for donor and recipient sizing in heart
-                  transplantation — with BMI, DuBois BSA, and undersize / oversize caution bands.
-                </p>
-                <ul class="feature-list">
-                  <li>Adult MESA-based PHM equations used by common UNOS / ISHLT calculators</li>
-                  <li>Independent height and weight units (ft/in, cm, lb, kg)</li>
-                  <li>Built for phone and iPad layouts</li>
-                </ul>
-                <div class="hero-actions">
-                  <a class="btn btn-primary" href="./apps/donorman/">DonorMan details</a>
-                  <a
-                    class="btn btn-secondary"
-                    href="https://docbaran-commits.github.io/donorman/"
-                    rel="noopener"
-                    >Open web demo</a
-                  >
-                </div>
-              </div>
+          <div class="section-head"><h2>The apps</h2></div>
+          <div class="cards three">
+            <article class="card">
+              <img class="app-icon" src="./assets/donorman/icon/icon-192.png" alt="" width="88" height="88" />
+              <h3 style="margin-top: 1rem">DonorMan</h3>
+              <p style="color: var(--muted); margin: 0.55rem 0 0">Heart transplant size matching with predicted heart mass (PHM).</p>
+              <ul class="feature-list">
+        <li><span>Up to four donors and four recipients</span></li>
+        <li><span>A clear caution when a heart is undersized or oversized</span></li>
+        <li><span>Send the results as a picture</span></li>
+      </ul>
+              <div class="hero-actions"><a class="btn btn-secondary" href="./apps/donorman/">More about DonorMan</a></div>
             </article>
-
-            <article class="card card-app reveal">
-              <img
-                class="app-icon"
-                src="./assets/hemoman/HemoMan_1024.png"
-                alt="HemoMan app icon"
-                width="88"
-                height="88"
-              />
-              <div>
-                <p class="badge badge-soon">Coming soon</p>
-                <h3>HemoMan</h3>
-                <p style="color: var(--muted); margin: 0.55rem 0 0">
-                  Cath-lab hemodynamics calculator for CI, SVI, SVR, PVR, PAPI, and RVSWI from
-                  bedside inputs, with optional on-device OCR of typewritten printouts.
-                </p>
-                <ul class="feature-list">
-                  <li>Live recalculation with clear input blockers</li>
-                  <li>On-device OCR assist — no cloud Vision keys required</li>
-                  <li>Decision-support helper; verify against lab standards</li>
-                </ul>
-                <div class="hero-actions">
-                  <a class="btn btn-secondary" href="./apps/hemoman/">HemoMan overview</a>
-                </div>
-              </div>
+            <article class="card">
+              <img class="app-icon" src="./assets/hemoman/HemoMan_1024.png" alt="" width="88" height="88" />
+              <h3 style="margin-top: 1rem">HemoMan</h3>
+              <p style="color: var(--muted); margin: 0.55rem 0 0">Right heart cath numbers, from voice, a scanned report or typing.</p>
+              <ul class="feature-list">
+        <li><span>Cardiac index, PVR, SVR, PAPI and more</span></li>
+        <li><span>Exercise slopes, VAD risk scores and VIS</span></li>
+        <li><span>Formulas shown in the app</span></li>
+      </ul>
+              <div class="hero-actions"><a class="btn btn-secondary" href="./apps/hemoman/">More about HemoMan</a></div>
+            </article>
+            <article class="card">
+              <img class="app-icon" src="./assets/referman/icon-192.png" alt="" width="88" height="88" />
+              <h3 style="margin-top: 1rem">ReferMan</h3>
+              <p style="color: var(--muted); margin: 0.55rem 0 0">Dictate a patient referral and share it as a locked PDF.</p>
+              <ul class="feature-list">
+        <li><span>Opens your own Mail or Messages</span></li>
+        <li><span>Keeps a record of what you shared</span></li>
+        <li><span>Deletes referrals after a set time</span></li>
+      </ul>
+              <div class="hero-actions"><a class="btn btn-secondary" href="./apps/referman/">More about ReferMan</a></div>
             </article>
           </div>
         </div>
@@ -132,54 +78,24 @@
 
       <section class="section">
         <div class="wrap">
-          <div class="section-head reveal">
-            <h2>Built for clinical trust</h2>
-            <p>Principles that guide every Baran Software application.</p>
-          </div>
+          <div class="section-head"><h2>Built for clinical trust</h2></div>
           <div class="cards three">
-            <article class="card reveal">
-              <h3>Transparent math</h3>
-              <p style="color: var(--muted); margin: 0.6rem 0 0">
-                Formulas and conventions are documented so clinicians can see how results are
-                produced.
-              </p>
-            </article>
-            <article class="card reveal">
-              <h3>On-device first</h3>
-              <p style="color: var(--muted); margin: 0.6rem 0 0">
-                DonorMan calculations run locally with no account and no analytics SDK. HemoMan’s
-                OCR path is designed to run in the browser on device.
-              </p>
-            </article>
-            <article class="card reveal">
-              <h3>Expandable catalog</h3>
-              <p style="color: var(--muted); margin: 0.6rem 0 0">
-                The site architecture is ready for additional cardiovascular calculation apps as
-                they are released.
-              </p>
-            </article>
+            <article class="card"><h3>Open about the math</h3><p style="color: var(--muted); margin: 0.6rem 0 0">DonorMan and HemoMan show their formulas and where they come from.</p></article>
+            <article class="card"><h3>On your device</h3><p style="color: var(--muted); margin: 0.6rem 0 0">Speech is recognized and results are calculated on your phone. What you enter stays there unless you share it.</p></article>
+            <article class="card"><h3>You decide</h3><p style="color: var(--muted); margin: 0.6rem 0 0">The apps read back what they understood, and you check it. They do not replace clinical judgment.</p></article>
           </div>
         </div>
       </section>
 
       <section class="section section-band">
-        <div class="wrap reveal">
-          <div class="section-head">
-            <h2>Support &amp; privacy</h2>
-            <p>
-              Apple App Store and organization enrollment require clear support and privacy
-              destinations. These pages are maintained for that purpose.
-            </p>
-          </div>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="./support/">Support</a>
-            <a class="btn btn-secondary" href="./privacy/">Privacy center</a>
-          </div>
+        <div class="wrap">
+          <div class="section-head"><h2>Support and privacy</h2><p>Answers to common questions, and a privacy policy for each app.</p></div>
+          <div class="hero-actions"><a class="btn btn-primary" href="./support/">Support</a><a class="btn btn-secondary" href="./privacy/">Privacy policies</a></div>
         </div>
       </section>
     </main>
 
     <footer class="site-footer" data-site-footer></footer>
-    <script src="./js/site.js" defer></script>
+    <script src="./js/site.js?v=2" defer></script>
   </body>
 </html>

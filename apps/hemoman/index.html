@@ -3,14 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>HemoMan — Cath-lab hemodynamics | Baran Software</title>
-    <meta
-      name="description"
-      content="HemoMan is an upcoming cath-lab hemodynamics calculator for CI, SVI, SVR, PVR, PAPI, and RVSWI, with optional on-device OCR of typewritten printouts."
-    />
+    <title>HemoMan: right heart cath numbers | Baran Software</title>
+    <meta name="description" content="HemoMan turns right heart cath values into cardiac index, PVR, SVR, PAPI and more. Say them, scan the report or type them." />
     <meta name="theme-color" content="#011752" />
     <link rel="icon" href="../../assets/hemoman/HemoMan_1024.png" type="image/png" />
-    <link rel="stylesheet" href="../../css/styles.css" />
+    <link rel="stylesheet" href="../../css/styles.css?v=2" />
     <link rel="canonical" href="https://baransoftware.app/apps/hemoman/" />
   </head>
   <body>
@@ -19,78 +16,57 @@
 
     <main id="main">
       <section class="page-hero">
-        <div class="wrap hero-grid">
-          <div>
-            <p class="breadcrumbs"><a href="../../">Home</a> / HemoMan</p>
-            <p class="eyebrow">Coming soon</p>
-            <h1>HemoMan</h1>
-            <p class="lede">
-              Cath-lab hemodynamics calculator — CI, SVI, SVR, PVR, PAPI, and RVSWI from bedside
-              inputs, with optional on-device OCR of typewritten printouts.
-            </p>
-            <div class="pill-row">
-              <span class="pill">PWA</span>
-              <span class="pill">On-device OCR</span>
-              <span class="pill">Decision support</span>
+        <div class="wrap">
+          <p class="breadcrumbs"><a href="../../">Home</a> / HemoMan</p>
+          <div class="hero-grid">
+            <div>
+              <p class="eyebrow">In testing for iPhone</p>
+              <h1>HemoMan</h1>
+              <p class="lede">Right heart cath numbers, worked out. Say them, scan the report or type them.</p>
+              <div class="pill-row"><span class="pill">Everything on your phone</span><span class="pill">No account</span><span class="pill">Light and dark mode</span></div>
+              <div class="hero-actions"><a class="btn btn-primary" href="../../privacy/hemoman/">Privacy policy</a><a class="btn btn-secondary" href="../../support/">Support</a></div>
+              <p class="hero-note">Not in the App Store yet.</p>
             </div>
-            <div class="hero-actions">
-              <a class="btn btn-secondary" href="../../privacy/hemoman/">Privacy notes</a>
-              <a class="btn btn-primary" href="../../support/">Contact support</a>
-            </div>
-          </div>
-          <div style="display: grid; place-items: center">
-            <img
-              class="app-icon"
-              style="width: 10rem; height: 10rem; border-radius: 2.2rem"
-              src="../../assets/hemoman/HemoMan_1024.png"
-              alt="HemoMan application icon"
-              width="160"
-              height="160"
-            />
+            <div class="phone-stage"><div class="phone"><img src="../../assets/hemoman/screens/results.webp" alt="HemoMan results: cardiac index 2.60 with PVR, SVR, PAPI and cardiac power output, from made-up values" width="402" height="874" /></div></div>
           </div>
         </div>
       </section>
 
       <section class="section">
-        <div class="wrap prose reveal">
-          <h2>Planned capabilities</h2>
-          <p>
-            The following capabilities are documented in the HemoMan project README and source. This
-            page does not invent App Store listing copy or screenshots that are not yet packaged for
-            Connect.
-          </p>
-          <ul>
-            <li>Manual entry with <code>/</code> or <code>-</code> pressure parsing (MAP derived from sys/dia when omitted)</li>
-            <li>Live recalculation with clear “needs X” blockers</li>
-            <li>Soft range validation with inline messages</li>
-            <li>Confirm before clearing all fields</li>
-            <li>
-              OCR assist: on-device PP-OCRv4 (Paddle/ONNX) — capture or upload → auto-fill → results
-            </li>
-            <li>Installable PWA (<code>vite-plugin-pwa</code>)</li>
-          </ul>
+        <div class="wrap">
+          <div class="section-head"><h2>What it does</h2><p>Every result shows what it needs, and every formula is in the app.</p></div>
+          <ul class="feature-list">
+        <li><span>Say the numbers in any order. HemoMan asks for what is missing</span></li>
+        <li><span>Scan a printed cath report, or pick a photo of one. Uncertain values are marked, and nothing is calculated until you confirm them</span></li>
+        <li><span>Cardiac output and index by Fick and thermodilution, SVI, PVR, SVR, TPG, PAPI, CVP/PCW, RVSWI, LVSWI and cardiac power output</span></li>
+        <li><span>Exercise tab: mPAP/CO and PAWP/CO slopes</span></li>
+        <li><span>VAD tab: HM3, EUROMACS, Michigan and STOP-RVF risk scores</span></li>
+        <li><span>VIS tab: vasoactive-inotropic score</span></li>
+        <li><span>Share a picture or copy a plain-text summary</span></li>
+      </ul>
+        </div>
+      </section>
 
-          <h2>OCR approach</h2>
-          <p>
-            HemoMan is designed to run OCR entirely in the browser (including offline use in an
-            iPhone PWA after the first model cache). No cloud Vision API keys are required for the
-            current client path. Same-origin OCR assets (models, ONNX Runtime WASM, OpenCV) ship
-            with the application.
-          </p>
-          <p>
-            Camera or photo library access may be requested when the clinician chooses capture or
-            gallery import for OCR assist.
-          </p>
-
-          <div class="disclaimer" role="note">
-            <strong>Disclaimer:</strong> Decision-support helper only. Verify against your lab’s
-            standards and clinical judgment.
+      <section class="section section-muted">
+        <div class="wrap">
+          <div class="section-head"><h2>Screenshots</h2><p>Every name and number is made up.</p></div>
+          <div class="shot-strip">
+            <figure class="shot"><img src="../../assets/hemoman/screens/start.webp" alt="Start screen: Say it, Scan it, Photo or Type it" width="402" height="874" loading="lazy" /><figcaption>Say it, scan it or type it</figcaption></figure>
+            <figure class="shot"><img src="../../assets/hemoman/screens/scan.webp" alt="A scanned made-up report with two values marked: check this" width="402" height="874" loading="lazy" /><figcaption>Uncertain values are marked</figcaption></figure>
+            <figure class="shot"><img src="../../assets/hemoman/screens/data.webp" alt="All values entered, with the main results on top" width="402" height="874" loading="lazy" /><figcaption>Every value on one screen</figcaption></figure>
+            <figure class="shot"><img src="../../assets/hemoman/screens/vad.webp" alt="VAD tab with the HM3 risk score" width="402" height="874" loading="lazy" /><figcaption>VAD risk scores</figcaption></figure>
           </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap prose">
+          <div class="disclaimer" role="note"><strong>Important:</strong> HemoMan is for decision support only. It is not a substitute for clinical judgment. Fick results assume an oxygen consumption of 125 × BSA. Check against your lab’s own standards.</div>
         </div>
       </section>
     </main>
 
     <footer class="site-footer" data-site-footer></footer>
-    <script src="../../js/site.js" defer></script>
+    <script src="../../js/site.js?v=2" defer></script>
   </body>
 </html>

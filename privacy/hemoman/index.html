@@ -3,14 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Privacy notes — HemoMan | Baran Software</title>
-    <meta
-      name="description"
-      content="Pre-release privacy notes for HemoMan based on current source behavior."
-    />
+    <title>HemoMan Privacy Policy | Baran Software</title>
+    <meta name="description" content="Privacy policy for HemoMan, by Baran Software." />
     <meta name="theme-color" content="#011752" />
     <link rel="icon" href="../../assets/hemoman/HemoMan_1024.png" type="image/png" />
-    <link rel="stylesheet" href="../../css/styles.css" />
+    <link rel="stylesheet" href="../../css/styles.css?v=2" />
     <link rel="canonical" href="https://baransoftware.app/privacy/hemoman/" />
   </head>
   <body>
@@ -20,71 +17,44 @@
     <main id="main">
       <section class="page-hero">
         <div class="wrap">
-          <p class="breadcrumbs">
-            <a href="../../">Home</a> / <a href="../">Privacy</a> / HemoMan
-          </p>
-          <h1>HemoMan privacy notes</h1>
-          <p class="meta">
-            Pre-release summary derived from the HemoMan repository README and source. Not a final
-            App Store Connect privacy policy until product release packaging is complete.
-          </p>
+          <p class="breadcrumbs"><a href="../../">Home</a> / <a href="../../privacy/">Privacy</a> / HemoMan</p>
+          <h1>HemoMan Privacy Policy</h1>
+          <p class="meta">Version of December 25, 2026 · Developer: David Baran</p>
         </div>
       </section>
 
       <section class="section">
         <div class="wrap prose">
-          <div class="disclaimer" role="note">
-            These notes describe observed current behavior. Items that still need confirmation for
-            App Store submission are tracked in <code>PRELAUNCH.md</code>.
-          </div>
-
-          <h2>What HemoMan does today</h2>
-          <ul>
-            <li>
-              Computes cath-lab hemodynamic indices (including CI, SVI, SVR, PVR, PAPI, and RVSWI)
-              from clinician-entered bedside values in the application UI.
-            </li>
-            <li>
-              Optional OCR assist runs <strong>in the browser / on device</strong> using PP-OCRv4
-              (Paddle/ONNX) assets shipped with the app. The README states no cloud Vision keys are
-              required for this path.
-            </li>
-            <li>
-              OCR may use camera capture or gallery/file upload when the clinician chooses those
-              actions (<code>OcrAssist</code> supports camera, gallery, and file sources).
-            </li>
-            <li>
-              Local <code>fetch</code> is used to load same-origin OCR model / WASM assets with
-              cache controls — not to upload patient values to a Baran Software API in the documented
-              client path.
-            </li>
-          </ul>
-
-          <h2>What is not claimed here</h2>
-          <ul>
-            <li>No final App Privacy nutrition labels have been published for HemoMan yet.</li>
-            <li>No public App Store privacy questionnaire answers are available yet.</li>
-            <li>
-              No <code>PrivacyInfo.xcprivacy</code> file was found in the HemoMan tree during site
-              investigation.
-            </li>
-          </ul>
-
-          <h2>Medical disclaimer</h2>
-          <p>
-            Decision-support helper only. Verify against your lab’s standards and clinical judgment.
-          </p>
-
-          <h2>Contact</h2>
-          <p>
-            Use <a href="../../support/">Support</a> for company support destinations. Update this
-            page when a dedicated HemoMan privacy policy is finalized for App Store Connect.
-          </p>
+      <div class="disclaimer" role="note"><strong>DRAFT: for attorney review.</strong> HemoMan is not in the App Store yet. This text may change before it is.</div>
+      <h2>Summary</h2>
+      <p>HemoMan is a calculator for right heart cath values. Everything happens on your device. The developer does not receive what you enter, say or scan. There is no account, no advertising and no analytics.</p>
+      <h2>What you enter</h2>
+      <p>You can enter measurements such as pressures, saturations, heart rate and body surface area, and for some scores an age and lab values. HemoMan does not ask for a name or a record number. The values stay on your device until you close the app. They are not saved after that.</p>
+      <h2>Scanning a report</h2>
+      <p>If you allow the camera or choose a photo, HemoMan reads the picture on your device. The picture is not sent to the developer, and HemoMan does not save it. A report can show a patient’s name, so cover it or leave it out of the picture when you can.</p>
+      <p>On iPhones that have Apple Intelligence, the model on the phone itself can help find the numbers in the text.</p>
+      <h2>Talking to HemoMan</h2>
+      <p>HemoMan uses the microphone only after you tap to talk. Apple’s speech recognition turns your speech into text on your device. HemoMan does not save the sound.</p>
+      <h2>Sharing</h2>
+      <p>You can share a picture of the results or copy a text summary. It goes only to the app you choose, and that app’s own rules apply.</p>
+      <h2>Network use</h2>
+      <p>Calculations need no internet connection. The first time you talk to HemoMan, iOS may download a speech model from Apple. That download contains nothing you entered or said.</p>
+      <h2>What is remembered</h2>
+      <p>HemoMan remembers which voice you chose and which results view you used last. Neither says anything about a patient.</p>
+      <h2>Test versions</h2>
+      <p>If you use HemoMan through Apple’s TestFlight, feedback and screenshots you choose to send, and crash reports, go to the developer through Apple. Do not send patient information or screenshots containing it.</p>
+      <h2>Children</h2>
+      <p>HemoMan is for clinicians. It is not directed at children.</p>
+      <h2>Medical disclaimer</h2>
+      <p>For decision support only. HemoMan is not a substitute for clinical judgment. Check results against your lab’s own standards.</p>
+      <h2>Changes and contact</h2>
+      <p>If this policy changes, the new version will be on this page.</p>
+      <p>Questions: <a href="../../support/">baransoftware.app/support</a></p>
         </div>
       </section>
     </main>
 
     <footer class="site-footer" data-site-footer></footer>
-    <script src="../../js/site.js" defer></script>
+    <script src="../../js/site.js?v=2" defer></script>
   </body>
 </html>

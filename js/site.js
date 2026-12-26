@@ -6,6 +6,7 @@
   const links = [
     { href: `${root}/apps/donorman/`, label: "DonorMan", match: "/apps/donorman" },
     { href: `${root}/apps/hemoman/`, label: "HemoMan", match: "/apps/hemoman" },
+    { href: `${root}/apps/referman/`, label: "ReferMan", match: "/apps/referman" },
     { href: `${root}/support/`, label: "Support", match: "/support" },
     { href: `${root}/privacy/`, label: "Privacy", match: "/privacy" },
   ]
@@ -33,14 +34,12 @@
               .join("")}
           </ul>
         </nav>
-        <a class="btn btn-primary nav-cta" href="${root}/apps/donorman/">View DonorMan</a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
           <span></span>
         </button>
       </div>
       <div class="wrap mobile-panel" id="mobile-nav" hidden>
         ${links.map((l) => `<a href="${l.href}">${l.label}</a>`).join("")}
-        <a class="btn btn-primary" style="margin-top:0.75rem" href="${root}/apps/donorman/">View DonorMan</a>
       </div>
     `
 
@@ -76,6 +75,7 @@
           <ul>
             <li><a href="${root}/apps/donorman/">DonorMan</a></li>
             <li><a href="${root}/apps/hemoman/">HemoMan</a></li>
+            <li><a href="${root}/apps/referman/">ReferMan</a></li>
           </ul>
         </div>
         <div>
@@ -83,7 +83,9 @@
           <ul>
             <li><a href="${root}/support/">Support</a></li>
             <li><a href="${root}/privacy/">Privacy</a></li>
-            <li><a href="${root}/privacy/donorman/">DonorMan Privacy Policy</a></li>
+            <li><a href="${root}/privacy/donorman/">DonorMan privacy policy</a></li>
+            <li><a href="${root}/privacy/hemoman/">HemoMan privacy policy</a></li>
+            <li><a href="${root}/privacy/referman/">ReferMan privacy policy</a></li>
           </ul>
         </div>
       </div>

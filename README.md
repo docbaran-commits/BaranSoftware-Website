@@ -17,11 +17,13 @@ Production marketing, support, and privacy site for **Baran Software** — clini
 | --- | --- |
 | `/` | Company home |
 | `/apps/donorman/` | DonorMan marketing & App Store–aligned details |
-| `/apps/hemoman/` | HemoMan coming-soon overview |
+| `/apps/hemoman/` | HemoMan |
+| `/apps/referman/` | ReferMan |
 | `/support/` | App Store Support URL destination |
 | `/privacy/` | Privacy hub |
 | `/privacy/donorman/` | DonorMan privacy policy (from `donorman/app-store/PRIVACY.md`) |
-| `/privacy/hemoman/` | HemoMan pre-release privacy notes |
+| `/privacy/hemoman/` | HemoMan privacy policy, draft for attorney review |
+| `/privacy/referman/` | ReferMan privacy policy (from `ReferMan/docs/privacy-policy.md`), draft for attorney review |
 
 Architecture is static HTML so additional `/apps/<name>/` product pages can be added without a framework rewrite.
 
@@ -48,6 +50,8 @@ Content was assembled from:
 - `docbaran-commits/HemoMan` (README + source behavior for upcoming product notes)
 
 See **`PRELAUNCH.md`** for unavailable facts (public App Store URL, org enrollment fields, support email, privacy manifests, etc.).
+
+Screenshots in `assets/*/screens` show the real apps with made-up patients. Browsers keep `/assets` for a week and `/css` and `/js` for a day, so give a changed picture a new name and raise the `?v=` number in the pages.
 
 ## License / copyright
 

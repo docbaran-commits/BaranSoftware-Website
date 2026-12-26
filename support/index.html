@@ -3,14 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Support — Baran Software</title>
-    <meta
-      name="description"
-      content="Support for Baran Software clinical applications including DonorMan and HemoMan."
-    />
+    <title>Support | Baran Software</title>
+    <meta name="description" content="Help with DonorMan, HemoMan and ReferMan." />
     <meta name="theme-color" content="#011752" />
     <link rel="icon" href="../assets/donorman/icon/icon-192.png" type="image/png" />
-    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/styles.css?v=2" />
     <link rel="canonical" href="https://baransoftware.app/support/" />
   </head>
   <body>
@@ -22,89 +19,58 @@
         <div class="wrap">
           <p class="breadcrumbs"><a href="../">Home</a> / Support</p>
           <h1>Support</h1>
-          <p class="lede">
-            Help for clinicians using Baran Software applications. This page is intended for App
-            Store Connect Support URL and organization support requirements.
-          </p>
+          <p class="lede">Help with DonorMan, HemoMan and ReferMan.</p>
         </div>
       </section>
 
       <section class="section">
-        <div class="wrap support-grid">
-          <article class="card reveal">
-            <h3>DonorMan</h3>
-            <p style="color: var(--muted)">
-              Clinical calculator for adult heart-transplant size matching using predicted heart
-              mass (PHM). No login. Values are computed on device.
-            </p>
-            <ul class="feature-list">
-              <li>
-                Web demo:
-                <a href="https://docbaran-commits.github.io/donorman/" rel="noopener"
-                  >docbaran-commits.github.io/donorman</a
-                >
-              </li>
-              <li>
-                Product issues:
-                <a href="https://github.com/docbaran-commits/donorman/issues" rel="noopener"
-                  >GitHub Issues</a
-                >
-              </li>
-              <li>
-                Privacy:
-                <a href="../privacy/donorman/">DonorMan Privacy Policy</a>
-              </li>
-              <li>App page: <a href="../apps/donorman/">baransoftware.app/apps/donorman</a></li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <h3>HemoMan</h3>
-            <p style="color: var(--muted)">
-              Upcoming cath-lab hemodynamics calculator. Public App Store and production support
-              channels will be linked here when the release is ready.
-            </p>
-            <ul class="feature-list">
-              <li>Overview: <a href="../apps/hemoman/">HemoMan product page</a></li>
-              <li>Privacy notes: <a href="../privacy/hemoman/">HemoMan privacy</a></li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <h3>Company contact</h3>
-            <p style="color: var(--muted)">
-              For App Review questions about DonorMan, use the review notes in App Store Connect
-              and GitHub Issues linked above.
-            </p>
-            <p style="color: var(--muted)">
-              A dedicated support email on the <strong>baransoftware.app</strong> domain is listed
-              in the pre-launch checklist until provisioned.
-            </p>
-          </article>
-
-          <article class="card reveal">
-            <h3>Common DonorMan questions</h3>
-            <p style="color: var(--muted)"><strong>Why do I see a caution?</strong></p>
-            <p style="color: var(--muted)">
-              Caution appears when the PHM ratio is undersized (&lt; 0.86) or oversized (&gt; 1.2).
-              Severe undersize uses a stronger visual treatment below 0.75.
-            </p>
-            <p style="color: var(--muted)"><strong>Pediatric use?</strong></p>
-            <p style="color: var(--muted)">
-              DonorMan is not validated for pediatric recipients and shows an on-screen notice when
-              a pediatric recipient age is entered.
-            </p>
-            <p style="color: var(--muted)"><strong>Does the app need the network?</strong></p>
-            <p style="color: var(--muted)">
-              PHM, BMI, and BSA are computed locally. A network connection is not required to
-              calculate results in the native / on-device calculator path.
-            </p>
-          </article>
+        <div class="wrap">
+          <div class="disclaimer" role="note" style="margin-bottom: 1.5rem"><strong>Do not send patient information or screenshots containing it.</strong></div>
+          <div class="support-grid">
+            <article class="card" id="donorman">
+              <h3>DonorMan</h3>
+              <p><strong>Why do I see a caution?</strong></p>
+              <p style="color: var(--muted)">The PHM ratio is undersized (&lt; 0.86) or oversized (&gt; 1.2). Below 0.75 the warning is stronger.</p>
+              <p><strong>Can I use it for children?</strong></p>
+              <p style="color: var(--muted)">No. It is not validated for pediatric recipients.</p>
+              <p><strong>Does it need the internet?</strong></p>
+              <p style="color: var(--muted)">Not to calculate. The first time you talk to it, iOS may download a speech model.</p>
+              <p><strong>I bought it on another device.</strong></p>
+              <p style="color: var(--muted)">Tap Restore Purchases, signed in with the same Apple Account.</p>
+              <p><a href="https://github.com/docbaran-commits/donorman/issues" rel="noopener">Report a problem on GitHub</a>. Reports there are public.</p>
+            </article>
+            <article class="card" id="hemoman">
+              <h3>HemoMan</h3>
+              <p><strong>Why is a result blank?</strong></p>
+              <p style="color: var(--muted)">It needs another value. The screen says how many are missing.</p>
+              <p><strong>Why are some scanned values red?</strong></p>
+              <p style="color: var(--muted)">HemoMan was not certain. Check them against the report and correct them before you confirm.</p>
+              <p><strong>Which cardiac output does it use?</strong></p>
+              <p style="color: var(--muted)">Thermodilution if you entered it, otherwise Fick with an assumed oxygen consumption of 125 × BSA.</p>
+            </article>
+            <article class="card" id="referman">
+              <h3>ReferMan</h3>
+              <p><strong>Mail doesn’t open.</strong></p>
+              <p style="color: var(--muted)">Add an account to Apple Mail, or tap Share with another app.</p>
+              <p><strong>The recipient can’t open the PDF.</strong></p>
+              <p style="color: var(--muted)">Give them the password again, with the dashes. If you no longer have it, share the referral again. That makes a new password.</p>
+              <p><strong>Did it arrive?</strong></p>
+              <p style="color: var(--muted)">ReferMan cannot tell. Confirm with the recipient directly.</p>
+            </article>
+            <article class="card">
+              <h3>All three apps</h3>
+              <p><strong>The app can’t hear me.</strong></p>
+              <p style="color: var(--muted)">Voice needs iOS 26 or later. Turn on the microphone for the app in the iPhone’s Settings.</p>
+              <p><strong>Contact</strong></p>
+              <p style="color: var(--muted)">If you are testing an app through TestFlight, use Send Beta Feedback there. A support address will be added here before the apps are in the App Store.</p>
+              <p><a href="../privacy/">Privacy policies</a></p>
+            </article>
+          </div>
         </div>
       </section>
     </main>
 
     <footer class="site-footer" data-site-footer></footer>
-    <script src="../js/site.js" defer></script>
+    <script src="../js/site.js?v=2" defer></script>
   </body>
 </html>
