@@ -17,7 +17,7 @@ Facts verified from DonorMan / HemoMan source materials appear on the site. Item
 - [ ] Legal entity name for organization enrollment (site currently brands as “Baran Software”; DonorMan copyright text still references David Baran)
 - [ ] D-U-N-S number and organization address (not published on the site)
 - [ ] Organization phone number
-- [ ] Dedicated support email on `baransoftware.app` (e.g. `support@baransoftware.app`) — not provisioned in materials reviewed
+- [x] Support email on the site: `support@baransoftware.app`
 - [ ] Confirm whether copyright line should remain “David Baran”, “Baran Software”, or a registered entity name
 
 ## DonorMan App Store
